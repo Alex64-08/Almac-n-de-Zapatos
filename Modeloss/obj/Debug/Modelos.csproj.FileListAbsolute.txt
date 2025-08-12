@@ -1,0 +1,6 @@
+C:\Users\Alex y Andrew\Desktop\29Julio\Modeloss\obj\Debug\Modelos.csproj.AssemblyReference.cache
+C:\Users\Alex y Andrew\Desktop\29Julio\Modeloss\obj\Debug\Modelos.csproj.CoreCompileInputs.cache
+C:\Users\Alex y Andrew\Desktop\29Julio\Modeloss\bin\Debug\Modeloss.dll
+C:\Users\Alex y Andrew\Desktop\29Julio\Modeloss\bin\Debug\Modeloss.pdb
+C:\Users\Alex y Andrew\Desktop\29Julio\Modeloss\obj\Debug\Modeloss.dll
+C:\Users\Alex y Andrew\Desktop\29Julio\Modeloss\obj\Debug\Modeloss.pdb
