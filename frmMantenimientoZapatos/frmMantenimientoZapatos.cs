@@ -74,10 +74,35 @@ namespace frmMantenimientoZapatos
             try
             {
                 Zapato zapato = new Zapato();
-                zapato.Nombre = txtNombreZapato.Text;
-                zapato.Precio = double.Parse(txtPrecio.Text);
+                if(txtNombreZapato.Text == string.Empty)
+                {
+                    MessageBox.Show("El campo Nombre no puede estar vacío.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+                else
+                {
+                    zapato.Nombre = txtNombreZapato.Text;
+                }
+
+                if (txtPrecio.Text == string.Empty || double.Parse(txtPrecio.Text) <= 0)
+                {
+                    MessageBox.Show("El campo Precio no puede estar vacío o contener valores negativos.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+                else
+                {
+                    zapato.Precio = double.Parse(txtPrecio.Text);
+                }
                 zapato.FechaCreacion = dtpFechaRegistro.Value;
-                zapato.CategoriaId = Convert.ToInt32(cmbCategoria.SelectedValue.ToString());
+
+                if (cmbCategoria.SelectedIndex == -1)
+                {
+                    MessageBox.Show("Debe seleccionar una categoría.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    return;
+                }
+                else
+                {
+                    zapato.CategoriaId = Convert.ToInt32(cmbCategoria.SelectedValue.ToString());
+                }
+                    
                 zapato.ImagenURL = "";
 
                 zapato.insertarZapato();
@@ -120,11 +145,37 @@ namespace frmMantenimientoZapatos
         private void btnActualizar_Click(object sender, EventArgs e)
         {
             Zapato zapatoActualizar = new Zapato();
-            zapatoActualizar.Nombre = txtNombreZapato2.Text;
-            zapatoActualizar.Precio = double.Parse(txtPrecio2.Text);
-            zapatoActualizar.FechaCreacion = dtpFechaRegistro2.Value;
-            zapatoActualizar.CategoriaId = Convert.ToInt32(cmbCategoria2.SelectedValue.ToString());
+            if (txtNombreZapato2.Text == string.Empty)
+            {
+                MessageBox.Show("El campo Nombre no puede estar vacío.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+            else
+            {
+                zapatoActualizar.Nombre = txtNombreZapato2.Text;
+            }
+
+            if (txtPrecio2.Text == string.Empty || double.Parse(txtPrecio2.Text) <= 0)
+            {
+                MessageBox.Show("El campo Precio no puede estar vacío o contener valores negativos.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+            else
+            {
+                zapatoActualizar.Precio = double.Parse(txtPrecio2.Text);
+            }
+
             zapatoActualizar.ZapatoId = int.Parse(dtgProductos2.CurrentRow.Cells[0].Value.ToString());
+            zapatoActualizar.FechaCreacion = dtpFechaRegistro2.Value;
+
+            if (cmbCategoria2.SelectedIndex == -1)
+            {
+                MessageBox.Show("Debe seleccionar una categoría.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
+            else
+            {
+                zapatoActualizar.CategoriaId = Convert.ToInt32(cmbCategoria2.SelectedValue.ToString());
+            }
+
 
             if (zapatoActualizar.actualizarZapato() == true)
             {

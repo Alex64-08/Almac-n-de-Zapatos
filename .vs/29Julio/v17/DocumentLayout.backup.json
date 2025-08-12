@@ -3,28 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B7D375E7-4237-485E-A65C-CF8A364BBF38}|frmMantenimientoZapatos\\Vista.csproj|c:\\users\\alex y andrew\\desktop\\29julio\\frmmantenimientozapatos\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7D375E7-4237-485E-A65C-CF8A364BBF38}|frmMantenimientoZapatos\\Vista.csproj|solutionrelative:frmmantenimientozapatos\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{06CD6102-1821-467B-9461-24B89DBFDCE6}|Modeloss\\Modelos.csproj|C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\modeloss\\entidades\\zapato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{06CD6102-1821-467B-9461-24B89DBFDCE6}|Modeloss\\Modelos.csproj|solutionrelative:modeloss\\entidades\\zapato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B7D375E7-4237-485E-A65C-CF8A364BBF38}|frmMantenimientoZapatos\\Vista.csproj|c:\\users\\alex y andrew\\desktop\\29julio\\frmmantenimientozapatos\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{B7D375E7-4237-485E-A65C-CF8A364BBF38}|frmMantenimientoZapatos\\Vista.csproj|C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\frmmantenimientozapatos\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{B7D375E7-4237-485E-A65C-CF8A364BBF38}|frmMantenimientoZapatos\\Vista.csproj|solutionrelative:frmmantenimientozapatos\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B7D375E7-4237-485E-A65C-CF8A364BBF38}|frmMantenimientoZapatos\\frmMantenimientoZapatos.csproj|C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\frmmantenimientozapatos\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{B7D375E7-4237-485E-A65C-CF8A364BBF38}|frmMantenimientoZapatos\\frmMantenimientoZapatos.csproj|solutionrelative:frmmantenimientozapatos\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B7D375E7-4237-485E-A65C-CF8A364BBF38}|frmMantenimientoZapatos\\Vista.csproj|C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\frmmantenimientozapatos\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B7D375E7-4237-485E-A65C-CF8A364BBF38}|frmMantenimientoZapatos\\Vista.csproj|solutionrelative:frmmantenimientozapatos\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{06CD6102-1821-467B-9461-24B89DBFDCE6}|Modeloss\\Modelos.csproj|C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\modeloss\\entidades\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{06CD6102-1821-467B-9461-24B89DBFDCE6}|Modeloss\\Modelos.csproj|solutionrelative:modeloss\\entidades\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{06CD6102-1821-467B-9461-24B89DBFDCE6}|Modeloss\\Modelos.csproj|C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\modeloss\\entidades\\talla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{06CD6102-1821-467B-9461-24B89DBFDCE6}|Modeloss\\Modelos.csproj|solutionrelative:modeloss\\entidades\\talla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06CD6102-1821-467B-9461-24B89DBFDCE6}|Modeloss\\Modelos.csproj|C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\modeloss\\entidades\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06CD6102-1821-467B-9461-24B89DBFDCE6}|Modeloss\\Modelos.csproj|solutionrelative:modeloss\\entidades\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{06CD6102-1821-467B-9461-24B89DBFDCE6}|Modeloss\\Modelos.csproj|C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\modeloss\\conexion\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -50,52 +46,53 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "frmMantenimientoZapatos.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\frmMantenimientoZapatos\\frmMantenimientoZapatos.cs",
-              "RelativeDocumentMoniker": "frmMantenimientoZapatos\\frmMantenimientoZapatos.cs",
-              "ToolTip": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\frmMantenimientoZapatos\\frmMantenimientoZapatos.cs [Dise\u00F1o]",
-              "RelativeToolTip": "frmMantenimientoZapatos\\frmMantenimientoZapatos.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T13:27:48.929Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
               "Title": "frmMantenimientoZapatos.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\frmMantenimientoZapatos\\frmMantenimientoZapatos.cs",
               "RelativeDocumentMoniker": "frmMantenimientoZapatos\\frmMantenimientoZapatos.cs",
-              "ToolTip": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\frmMantenimientoZapatos\\frmMantenimientoZapatos.cs [Dise\u00F1o]",
-              "RelativeToolTip": "frmMantenimientoZapatos\\frmMantenimientoZapatos.cs [Dise\u00F1o]",
+              "ToolTip": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\frmMantenimientoZapatos\\frmMantenimientoZapatos.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "frmMantenimientoZapatos\\frmMantenimientoZapatos.cs [Dise\u00F1o]*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-11T14:14:16.423Z"
+              "WhenOpened": "2025-08-12T20:07:48.491Z",
+              "EditorCaption": " [Dise\u00F1o]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Zapato.cs",
               "DocumentMoniker": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\Modeloss\\Entidades\\Zapato.cs",
               "RelativeDocumentMoniker": "Modeloss\\Entidades\\Zapato.cs",
-              "ToolTip": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\Modeloss\\Entidades\\Zapato.cs*",
-              "RelativeToolTip": "Modeloss\\Entidades\\Zapato.cs*",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAkwHgAAABwAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\Modeloss\\Entidades\\Zapato.cs",
+              "RelativeToolTip": "Modeloss\\Entidades\\Zapato.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAjwGwAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-07-29T20:48:37.34Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "frmMantenimientoZapatos.cs",
               "DocumentMoniker": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\frmMantenimientoZapatos\\frmMantenimientoZapatos.cs",
               "RelativeDocumentMoniker": "frmMantenimientoZapatos\\frmMantenimientoZapatos.cs",
-              "ToolTip": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\frmMantenimientoZapatos\\frmMantenimientoZapatos.cs",
-              "RelativeToolTip": "frmMantenimientoZapatos\\frmMantenimientoZapatos.cs",
-              "ViewState": "AgIAAJ4AAAAAAAAAAAAWwKwAAAAgAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\frmMantenimientoZapatos\\frmMantenimientoZapatos.cs*",
+              "RelativeToolTip": "frmMantenimientoZapatos\\frmMantenimientoZapatos.cs*",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAUwKUAAABmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-12T13:47:32.43Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Talla.cs",
+              "DocumentMoniker": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\Modeloss\\Entidades\\Talla.cs",
+              "RelativeDocumentMoniker": "Modeloss\\Entidades\\Talla.cs",
+              "ToolTip": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\Modeloss\\Entidades\\Talla.cs",
+              "RelativeToolTip": "Modeloss\\Entidades\\Talla.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAiwB4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T20:45:46.575Z"
             },
             {
               "$type": "Document",
@@ -105,27 +102,13 @@
               "RelativeDocumentMoniker": "Modeloss\\Entidades\\Categoria.cs",
               "ToolTip": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\Modeloss\\Entidades\\Categoria.cs",
               "RelativeToolTip": "Modeloss\\Entidades\\Categoria.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAqwA8AAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-29T20:44:44.162Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-29T20:44:44.162Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Talla.cs",
-              "DocumentMoniker": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\Modeloss\\Entidades\\Talla.cs",
-              "RelativeDocumentMoniker": "Modeloss\\Entidades\\Talla.cs",
-              "ToolTip": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\Modeloss\\Entidades\\Talla.cs",
-              "RelativeToolTip": "Modeloss\\Entidades\\Talla.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAiwB4AAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-29T20:45:46.575Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
               "Title": "ConexionDB.cs",
               "DocumentMoniker": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\Modeloss\\Conexion\\ConexionDB.cs",
               "RelativeDocumentMoniker": "Modeloss\\Conexion\\ConexionDB.cs",
@@ -137,7 +120,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\frmMantenimientoZapatos\\Program.cs",
               "RelativeDocumentMoniker": "frmMantenimientoZapatos\\Program.cs",
@@ -149,7 +132,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 7,
               "Title": "ConexionDB.cs",
               "DocumentMoniker": "C:\\Users\\Alex y Andrew\\Desktop\\29Julio\\Modeloss\\Conexion\\ConexionDB.cs",
               "RelativeDocumentMoniker": "Modeloss\\Conexion\\ConexionDB.cs",
